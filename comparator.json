@@ -1,0 +1,10 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CerecedaConjecture.cereceda_conjecture.variants.connected",
+    "CerecedaConjecture.cereceda_conjecture.variants.polynomial",
+    "CerecedaConjecture.cereceda_conjecture.variants.many_colours"
+  ],
+  "enable_nanoda": false
+}

@@ -1,0 +1,28 @@
+schema_version: "0.4"
+title: "Cereceda's Conjecture: Polynomial Recolouring Bounds and Quadratic Many-Colours Bound"
+description: >
+  Lean 4 formalization by Gemini Neon of all three solved variants of
+  FormalConjectures/Wikipedia/CerecedaConjecture.lean from google-deepmind/formal-conjectures
+  (connected, polynomial, and many_colours), following Bousquet and Heinrich (2019):
+  every two proper (d+2)-colourings of an n-vertex d-degenerate graph are connected in
+  O_d(n^{d+1}) single-vertex recolouring steps, and every two proper l-colourings with
+  3d + 3 <= 2l are connected in O(n^2) steps with a uniform constant independent of d and l.
+authors:
+  - name: "Hong Haomiao (洪浩淼)"
+    github: "dumbjack"
+    email: "281856524+dumbjack@users.noreply.github.com"
+  - name: "Gemini Neon"
+    role: "AI formalization"
+source:
+  repository: "https://github.com/google-deepmind/formal-conjectures"
+  file: "FormalConjectures/Wikipedia/CerecedaConjecture.lean"
+  theorems:
+    - "CerecedaConjecture.cereceda_conjecture.variants.connected"
+    - "CerecedaConjecture.cereceda_conjecture.variants.polynomial"
+    - "CerecedaConjecture.cereceda_conjecture.variants.many_colours"
+references:
+  - "N. Bousquet and M. Heinrich, A polynomial version of Cereceda's conjecture, arXiv:1903.05619 (2019); J. Combin. Theory Ser. B 155 (2022), 1-16."
+  - "L. Cereceda, Mixing graph colourings, PhD thesis, London School of Economics (2007)."
+lean_version: "leanprover/lean4:v4.36.0"
+mathlib_rev: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+license: "Apache-2.0"
