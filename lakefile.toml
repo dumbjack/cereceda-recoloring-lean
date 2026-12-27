@@ -1,4 +1,4 @@
-name = "enomoto-ota-ore-lean"
+name = "cereceda-recoloring-lean"
 version = "0.1.0"
 defaultTargets = ["Challenge", "Solution"]
 
